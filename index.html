@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GreenVault – Photo Archive</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">GreenVault</div>
+    <div class="tagline">Capture • Upload • Store • Download</div>
+</header>
+
+<main>
+
+    <!-- TOOLS SECTION -->
+    <section class="tools">
+
+        <!-- CAMERA CARD -->
+        <div class="tool-card">
+            <h3>Live Camera</h3>
+            <video id="video" autoplay playsinline></video>
+            <button onclick="capturePhoto()">Capture Photo</button>
+        </div>
+
+        <!-- UPLOAD CARD -->
+        <div class="tool-card">
+            <h3>Upload from Device</h3>
+            <input type="file" id="fileInput" accept="image/*">
+            <button onclick="uploadFile()">Upload Image</button>
+        </div>
+
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section">
+        <h2>Photo Archive</h2>
+        <div id="gallery"></div>
+    </section>
+
+</main>
+
+<!-- Hidden canvas -->
+<canvas id="canvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
